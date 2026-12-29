@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="SOMA Marketplace digital storefront preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141417"/>
+      <stop offset="100%" stop-color="#0b0b0e"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+
+  <!-- Window Frame -->
+  <rect x="64" y="42" width="512" height="276" rx="14" fill="#111114" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <!-- Top Bar -->
+  <line x1="64" y1="80" x2="576" y2="80" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <circle cx="88" cy="61" r="4" fill="#ffffff" fill-opacity="0.22"/>
+  <circle cx="104" cy="61" r="4" fill="#ffffff" fill-opacity="0.14"/>
+  <circle cx="120" cy="61" r="4" fill="#ffffff" fill-opacity="0.09"/>
+  <rect x="210" y="53" width="220" height="16" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="320" y="64" text-anchor="middle" fill="#a1a1aa" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="0.06em">SOMA MARKETPLACE</text>
+
+  <!-- Sidebar nav abstraction -->
+  <rect x="86" y="102" width="94" height="192" rx="10" fill="url(#sheen)" stroke="#ffffff" stroke-opacity="0.07"/>
+  <rect x="98" y="118" width="52" height="7" rx="3.5" fill="#fafafa" fill-opacity="0.8"/>
+  <rect x="98" y="142" width="70" height="6" rx="3" fill="#ffffff" fill-opacity="0.16"/>
+  <rect x="98" y="158" width="58" height="6" rx="3" fill="#ffffff" fill-opacity="0.10"/>
+  <rect x="98" y="174" width="66" height="6" rx="3" fill="#ffffff" fill-opacity="0.10"/>
+  <rect x="98" y="190" width="50" height="6" rx="3" fill="#ffffff" fill-opacity="0.10"/>
+  <rect x="98" y="256" width="70" height="24" rx="6" fill="#fafafa" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.12"/>
+  <rect x="111" y="265" width="44" height="6" rx="3" fill="#fafafa" fill-opacity="0.65"/>
+
+  <!-- Product Grid (3x2 minimal cards) -->
+  <g transform="translate(198,102)">
+    <rect x="0" y="0" width="110" height="90" rx="10" fill="#18181b" stroke="#ffffff" stroke-opacity="0.11"/>
+    <rect x="10" y="10" width="90" height="42" rx="6" fill="#ffffff" fill-opacity="0.06"/>
+    <rect x="10" y="61" width="58" height="6" rx="3" fill="#fafafa" fill-opacity="0.72"/>
+    <rect x="10" y="73" width="36" height="5" rx="2.5" fill="#a1a1aa" fill-opacity="0.45"/>
+    <rect x="78" y="68" width="22" height="12" rx="4" fill="#fafafa" fill-opacity="0.88"/>
+
+    <rect x="122" y="0" width="110" height="90" rx="10" fill="#18181b" stroke="#ffffff" stroke-opacity="0.11"/>
+    <rect x="132" y="10" width="90" height="42" rx="6" fill="#ffffff" fill-opacity="0.045"/>
+    <circle cx="177" cy="31" r="11" fill="none" stroke="#fafafa" stroke-opacity="0.28" stroke-width="1.5"/>
+    <rect x="132" y="61" width="64" height="6" rx="3" fill="#fafafa" fill-opacity="0.72"/>
+    <rect x="132" y="73" width="32" height="5" rx="2.5" fill="#a1a1aa" fill-opacity="0.45"/>
+    <rect x="200" y="68" width="22" height="12" rx="4" fill="#ffffff" fill-opacity="0.14"/>
+
+    <rect x="244" y="0" width="110" height="90" rx="10" fill="#18181b" stroke="#ffffff" stroke-opacity="0.11"/>
+    <rect x="254" y="10" width="90" height="42" rx="6" fill="#ffffff" fill-opacity="0.045"/>
+    <rect x="284" y="21" width="30" height="20" rx="4" fill="none" stroke="#fafafa" stroke-opacity="0.25" stroke-width="1.5"/>
+    <rect x="254" y="61" width="52" height="6" rx="3" fill="#fafafa" fill-opacity="0.72"/>
+    <rect x="254" y="73" width="40" height="5" rx="2.5" fill="#a1a1aa" fill-opacity="0.45"/>
+    <rect x="322" y="68" width="22" height="12" rx="4" fill="#ffffff" fill-opacity="0.14"/>
+
+    <rect x="0" y="102" width="171" height="90" rx="10" fill="url(#sheen)" stroke="#ffffff" stroke-opacity="0.09"/>
+    <rect x="14" y="116" width="68" height="6" rx="3" fill="#fafafa" fill-opacity="0.65"/>
+    <rect x="14" y="130" width="142" height="1" fill="#ffffff" fill-opacity="0.08"/>
+    <rect x="14" y="142" width="116" height="5" rx="2.5" fill="#a1a1aa" fill-opacity="0.36"/>
+    <rect x="14" y="154" width="92" height="5" rx="2.5" fill="#a1a1aa" fill-opacity="0.28"/>
+    <rect x="14" y="168" width="64" height="10" rx="5" fill="#fafafa" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.16"/>
+
+    <rect x="183" y="102" width="171" height="90" rx="10" fill="url(#sheen)" stroke="#ffffff" stroke-opacity="0.09"/>
+    <rect x="197" y="116" width="76" height="6" rx="3" fill="#fafafa" fill-opacity="0.65"/>
+    <path d="M197 174 L225 156 L252 162 L286 138 L314 146 L340 128" fill="none" stroke="#fafafa" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="340" cy="128" r="3" fill="#fafafa"/>
+  </g>
+</svg>

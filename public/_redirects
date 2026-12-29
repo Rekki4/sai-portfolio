@@ -1,0 +1,4 @@
+# Clean URL redirects for Cloudflare Pages
+/cv        /resume.html   301
+/resume    /resume.html   200
+/home      /              301

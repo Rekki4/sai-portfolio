@@ -1,0 +1,8 @@
+# Copy to .dev.vars ONLY for local Wrangler testing (NEVER commit real secrets!).
+# In production, set these as Encrypted Secrets in:
+# Cloudflare Dashboard -> Workers & Pages -> Your Project -> Settings -> Variables and Secrets
+
+RESEND_API_KEY=re_replace_with_your_resend_api_key
+CONTACT_TO_EMAIL=saisumandey@outlook.com
+CONTACT_FROM_EMAIL="Sai Suman Dey Portfolio <onboarding@resend.dev>"
+ALLOWED_ORIGIN=https://saisumandey.pages.dev

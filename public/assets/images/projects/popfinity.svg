@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="POPFINITY mobile HTML5 bubble shooter preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141417"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+
+  <!-- Background decorative subtle rings -->
+  <circle cx="140" cy="180" r="88" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <circle cx="500" cy="180" r="88" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+  <text x="116" y="176" fill="#fafafa" fill-opacity="0.45" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="0.16em">HTML5</text>
+  <text x="116" y="196" fill="#a1a1aa" fill-opacity="0.4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="10">Canvas Engine</text>
+  <text x="454" y="176" fill="#fafafa" fill-opacity="0.45" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="0.16em">MOBILE</text>
+  <text x="454" y="196" fill="#a1a1aa" fill-opacity="0.4" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="10">Touch Friendly</text>
+
+  <!-- Phone Frame -->
+  <rect x="228" y="28" width="184" height="304" rx="28" fill="#101013" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1.5"/>
+  <rect x="238" y="38" width="164" height="284" rx="20" fill="#16161a" stroke="#ffffff" stroke-opacity="0.07"/>
+  <!-- Top Notch -->
+  <rect x="292" y="46" width="56" height="8" rx="4" fill="#09090b"/>
+
+  <!-- Bubble cluster -->
+  <g stroke="#ffffff" stroke-opacity="0.24" stroke-width="1">
+    <!-- Row 1 -->
+    <circle cx="268" cy="92" r="14" fill="#fafafa" fill-opacity="0.88"/>
+    <circle cx="298" cy="92" r="14" fill="#52525b" fill-opacity="0.55"/>
+    <circle cx="328" cy="92" r="14" fill="#a1a1aa" fill-opacity="0.55"/>
+    <circle cx="358" cy="92" r="14" fill="#fafafa" fill-opacity="0.88"/>
+    <!-- Row 2 -->
+    <circle cx="283" cy="118" r="14" fill="#a1a1aa" fill-opacity="0.55"/>
+    <circle cx="313" cy="118" r="14" fill="#fafafa" fill-opacity="0.88"/>
+    <circle cx="343" cy="118" r="14" fill="#52525b" fill-opacity="0.55"/>
+    <!-- Row 3 -->
+    <circle cx="268" cy="144" r="14" fill="#27272a" fill-opacity="0.9"/>
+    <circle cx="298" cy="144" r="14" fill="#fafafa" fill-opacity="0.72"/>
+    <circle cx="328" cy="144" r="14" fill="#27272a" fill-opacity="0.9"/>
+    <circle cx="358" cy="144" r="14" fill="#a1a1aa" fill-opacity="0.45"/>
+    <!-- Row 4 -->
+    <circle cx="313" cy="170" r="14" fill="#fafafa" fill-opacity="0.32" stroke-dasharray="3 2"/>
+  </g>
+
+  <!-- Trajectory Aim Line -->
+  <line x1="320" y1="274" x2="313" y2="188" stroke="#fafafa" stroke-opacity="0.42" stroke-width="1.5" stroke-dasharray="4 6" stroke-linecap="round"/>
+
+  <!-- Launcher Bubble -->
+  <circle cx="320" cy="280" r="15" fill="#fafafa" fill-opacity="0.95"/>
+  <circle cx="315" cy="275" r="3.5" fill="#ffffff"/>
+  <path d="M294 294 A 30 30 0 0 1 346 294" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Label -->
+  <text x="320" y="311" text-anchor="middle" fill="#a1a1aa" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8.5" font-weight="600" letter-spacing="0.22em">POPFINITY</text>
+</svg>
