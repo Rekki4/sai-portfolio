@@ -176,6 +176,9 @@ export async function onRequestPost(context) {
     });
 
     if (!res.ok) {
+      const errorDetails = await res.text();
+      console.error("Resend API Error:", res.status, errorDetails);
+
       return json(
         { ok: false, error: "Could not deliver message right now. Please email directly." },
         502
