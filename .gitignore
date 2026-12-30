@@ -17,3 +17,6 @@ Thumbs.db
 *.log
 node_modules/
 .wrangler/
+.dev.vars.save
+.dev.vars
+.env
