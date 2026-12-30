@@ -310,8 +310,8 @@ export const SITE_CONFIG = {
    *   3. Add "https://formspree.io" to `connect-src` in public/_headers.
    */
   contactForm: {
-    endpoint: "",
-    providerLabel: "Direct Email Draft",
+    endpoint: "/api/contact",
+    providerLabel: "Resend Email",
     cooldownSeconds: 15,
   },
 };
